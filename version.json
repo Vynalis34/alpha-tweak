@@ -1,5 +1,1 @@
-{
- "version": "2.5",
- "sha256": "0350845DCE943E4679D71D33F2302DA1493883CFD23369F175A6F7539900C42C",
- "nouveautes": "Plus de textes traduits et message apres la mise a jour."
-}
+{"version": "3.2", "sha256": "44EAFBCFCDFAB0B78A8892087D4151DE62E1D782E88FB13B9522CCE179214083", "nouveautes": "La fenetre de la souris affiche le delai ajoute par Windows."}
